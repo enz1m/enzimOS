@@ -27,7 +27,7 @@
 enzimOS is a Linux desktop on a rolling Arch Linux base. The shell, Settings and core apps are built together on one Rust UI framework, [enzUI](https://github.com/enz1m/enzui), so the parts of the desktop know about each other: apps report what they're doing to the shell, share one on-device AI service, and follow the same permissions, theme and shortcuts.
 
 > [!NOTE]
-> enzimOS is in **alpha**. Expect rough edges, and keep backups.
+> enzimOS is in **alpha**. Back up your files before installing. Read the [alpha-12 release notes and known issues](https://enzim.dev/download#release-notes).
 
 ## Screenshots
 
@@ -36,7 +36,7 @@ enzimOS is a Linux desktop on a rolling Arch Linux base. The shell, Settings and
     <td colspan="2"><img src="assets/screenshots/desktop-frame.webp" alt="Frame layout with Files and Text side by side while dictation listens"><br><sub><b>Frame layout</b> · Files and Text side by side, dictation listening</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/screenshots/assistant.webp" alt="Assistant adding meetings from an email to Calendar and drafting a reply in Mail"><br><sub><b>Assistant</b> · works with your apps, asks before acting</sub></td>
+    <td width="50%"><img src="assets/screenshots/assistant.webp" alt="Assistant adding meetings from an email to Calendar and drafting a reply in Mail"><br><sub><b>Assistant</b> · suggests actions you can skip</sub></td>
     <td width="50%"><img src="assets/screenshots/browser.webp" alt="Browser with its appearance panel open, choosing colour, frame and sizes"><br><sub><b>Browser</b> · appearance, colour and layout</sub></td>
   </tr>
 </table>
@@ -51,12 +51,12 @@ More on [enzim.dev/desktop](https://enzim.dev/desktop) and [enzim.dev/apps](http
     <td width="50%" valign="top"><img src="assets/features/control-center.webp" alt="" width="100%"><br><b>Apps and the shell work together</b><br>Copies, downloads and transfers show their progress in the shell. Apps running in the background are listed, so you can stop them, and a notification opens the right place in the app or in Settings.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/features/ai.webp" alt="" width="100%"><br><b>AI that apps can use</b><br>One on-device AI service is shared by the whole desktop: Writing Tools in text fields, dictation into any app (<kbd>Super</kbd>+<kbd>H</kbd>), and an Assistant that works through your apps and asks before it acts. Cloud models are optional, and local requests never fall back to them.</td>
+    <td width="50%" valign="top"><img src="assets/features/ai.webp" alt="" width="100%"><br><b>AI that apps can use</b><br>One on-device AI service is shared by the whole desktop: Writing Tools in text fields, dictation in supported text fields (<kbd>Super</kbd>+<kbd>H</kbd>), and an Assistant that suggests actions and uses your apps according to the permissions you grant. Cloud models are optional, and local requests never fall back to them.</td>
     <td width="50%" valign="top"><img src="assets/features/layouts.webp" alt="" width="100%"><br><b>Islands or Frame</b><br>Floating panels, or a bar, sidebar and dock joined into one frame. Each desktop can tile or float, and one accent colour carries across the shell and every app, in light and dark.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="assets/features/permissions.webp" alt="" width="100%"><br><b>Permissions you can see</b><br>Store shows the access a Flatpak asks for before it installs, and you can turn items off first. Settings changes them per app later, and an update that wants more access waits for you.</td>
-    <td width="50%" valign="top"><img src="assets/features/restore.webp" alt="" width="100%"><br><b>Updates you can undo</b><br>Updates install live from signed repositories, and each one leaves a dated restore point you can boot back into. Home folder snapshots, encrypted backups and a separate recovery system cover the rest.</td>
+    <td width="50%" valign="top"><img src="assets/features/restore.webp" alt="" width="100%"><br><b>Updates you can undo</b><br>Updates install live from signed repositories, and system snapshots let you restore an earlier state. Home folder snapshots, encrypted backups and a separate recovery system cover the rest.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="assets/features/phone-link.webp" alt="" width="100%"><br><b>Your phone on the desktop</b><br>Pair an Android phone to share files and clipboard text, see its notifications and control media. Open a desktop app on the phone, or stream the whole desktop.</td>
@@ -64,11 +64,22 @@ More on [enzim.dev/desktop](https://enzim.dev/desktop) and [enzim.dev/apps](http
   </tr>
 </table>
 
-Runs on 64-bit PCs and laptops. Drivers your hardware needs, such as a fingerprint reader or Wi-Fi chip, are offered in Settings. You can also add the desktop to an existing Arch Linux install with [enzimos-arch](https://github.com/enz1m/enzimos-arch).
+The [desktop ISO](https://enzim.dev/download) needs an x86-64 PC with UEFI and at least 4 GiB of RAM. Allow 40 GB of disk space. See the [installation guide](https://enzim.dev/docs/os/installing) for USB and Secure Boot instructions. The firewall is off on new installs starting with alpha-12. Updates preserve your existing setting.
+
+Drivers your hardware needs, such as a fingerprint reader or Wi-Fi chip, are offered in Settings. You can also add the desktop to an existing Arch Linux install with [enzimos-arch](https://github.com/enz1m/enzimos-arch).
 
 ## Apps
 
-Every app is built on enzUI and follows the system theme. Each one has its own repository.
+Files and Settings share a scan dialog. Mail and Calendar can work together through Assistant. Each app has its own repository.
+
+On another x86-64 Linux desktop with Flatpak, you can try the apps without installing enzimOS. For example, to install Files:
+
+```sh
+flatpak remote-add --user --if-not-exists enzimos https://flatpak.enzim.dev/enzimos.flatpakrepo
+flatpak install --user enzimos io.github.enzui.Files
+```
+
+See the [app list and launcher troubleshooting](https://enzim.dev/docs/apps#install-with-flatpak). Store ships as a native enzimOS package. Some features, including scanning, need enzimOS services.
 
 <table>
   <tr>
@@ -82,7 +93,7 @@ Every app is built on enzUI and follows the system theme. Each one has its own r
     <td align="center" valign="top" width="20%"><a href="https://github.com/enz1m/photos"><img src="assets/icons/photos.png" width="56" alt=""><br><b>Photos</b></a><br><sub>Photo library and reversible editor</sub></td>
     <td align="center" valign="top" width="20%"><a href="https://github.com/enz1m/video"><img src="assets/icons/video.png" width="56" alt=""><br><b>Video</b></a><br><sub>Videos, Plex, Jellyfin and Emby</sub></td>
     <td align="center" valign="top" width="20%"><a href="https://github.com/enz1m/reader"><img src="assets/icons/reader.png" width="56" alt=""><br><b>Reader</b></a><br><sub>PDF, EPUB and CBZ</sub></td>
-    <td align="center" valign="top" width="20%"><a href="https://github.com/enz1m/calendar"><img src="assets/icons/calendar.png" width="56" alt=""><br><b>Calendar</b></a><br><sub>Local events and reminders</sub></td>
+    <td align="center" valign="top" width="20%"><a href="https://github.com/enz1m/calendar"><img src="assets/icons/calendar.png" width="56" alt=""><br><b>Calendar</b></a><br><sub>Events and background reminders</sub></td>
     <td align="center" valign="top" width="20%"><a href="https://github.com/enz1m/terminal"><img src="assets/icons/terminal.png" width="56" alt=""><br><b>Terminal</b></a><br><sub>Local shells and SSH</sub></td>
   </tr>
   <tr>
