@@ -27,7 +27,7 @@
 enzimOS is a Linux desktop on a rolling Arch Linux base. The shell, Settings and core apps are built together on one Rust UI framework, [enzUI](https://github.com/enz1m/enzui), so the parts of the desktop know about each other: apps report what they're doing to the shell, share one on-device AI service, and follow the same permissions, theme and shortcuts.
 
 > [!NOTE]
-> enzimOS is in **alpha**. Back up your files before installing. Read the [alpha-12 release notes and known issues](https://enzim.dev/download#release-notes).
+> enzimOS is in **alpha**. Back up your files before [installing](https://enzim.dev/docs/os/installing). Read the [current release notes and known issues](https://enzim.dev/download#release-notes).
 
 ## Screenshots
 
