@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/desktop-islands.webp" alt="The enzimOS desktop in the Islands layout, with Browser and Photos open" width="100%">
+  <img src="assets/screenshots/desktop-islands.webp" alt="The enzimOS desktop in the Islands layout, with Messages, Music and Calendar open" width="100%">
 </p>
 
 ## About
@@ -33,11 +33,15 @@ enzimOS is a Linux desktop on a rolling Arch Linux base. The shell, Settings and
 
 <table>
   <tr>
-    <td colspan="2"><img src="assets/screenshots/desktop-frame.webp" alt="Frame layout with Files and Text side by side while dictation listens"><br><sub><b>Frame layout</b> · Files and Text side by side, dictation listening</sub></td>
+    <td colspan="2"><img src="assets/screenshots/desktop-frame.webp" alt="Frame layout with Text and Terminal side by side"><br><sub><b>Frame layout</b> · Text and Terminal side by side</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/screenshots/assistant.webp" alt="Assistant adding meetings from an email to Calendar and drafting a reply in Mail"><br><sub><b>Assistant</b> · suggests actions you can skip</sub></td>
-    <td width="50%"><img src="assets/screenshots/browser.webp" alt="Browser with its appearance panel open, choosing colour, frame and sizes"><br><sub><b>Browser</b> · appearance, colour and layout</sub></td>
+    <td width="50%"><img src="assets/screenshots/assistant.webp" alt="Assistant answering with a packing list beside Messages, Music and Calendar"><br><sub><b>Assistant</b> · answers with a model on your computer</sub></td>
+    <td width="50%"><img src="assets/screenshots/colours-harbour.webp" alt="Photos and Files in deep green colours over sailing boats"><br><sub><b>Your colours</b> · one colour for the shell and every app</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/colours-lavender.webp" alt="Mail and Reader in lavender colours over a lake"><br><sub><b>Mail and Reader</b> · lavender colours</sub></td>
+    <td width="50%"><img src="assets/screenshots/colours-rosewood.webp" alt="Music and Calculator in light rosewood colours"><br><sub><b>Music and Calculator</b> · light rosewood colours</sub></td>
   </tr>
 </table>
 
