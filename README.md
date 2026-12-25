@@ -33,6 +33,9 @@ enzimOS is a Linux desktop on a rolling Arch Linux base. The shell, Settings and
 
 <table>
   <tr>
+    <td colspan="2"><img src="assets/screenshots/open-apps.webp" alt="Opening Photos, Files and Maps from Search while the windows arrange themselves"><br><sub><b>Tiling</b> · windows make room for each other as apps open</sub></td>
+  </tr>
+  <tr>
     <td colspan="2"><img src="assets/screenshots/desktop-frame.webp" alt="Frame layout with Text and Terminal side by side"><br><sub><b>Frame layout</b> · Text and Terminal side by side</sub></td>
   </tr>
   <tr>
