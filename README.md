@@ -15,7 +15,7 @@
   <a href="https://enzim.dev"><img alt="Website" src="https://img.shields.io/badge/website-enzim.dev-1f2328?style=flat-square"></a>
   <a href="https://enzim.dev/download"><img alt="Download" src="https://img.shields.io/badge/download-ISO-2563eb?style=flat-square"></a>
   <a href="https://enzim.dev/docs"><img alt="Docs" src="https://img.shields.io/badge/docs-enzim.dev%2Fdocs-1f2328?style=flat-square"></a>
-  <img alt="Status: alpha" src="https://img.shields.io/badge/status-alpha-d97706?style=flat-square">
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-d97706?style=flat-square">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 enzimOS is a Linux desktop on a rolling Arch Linux base. The shell, Settings and core apps are built together on one Rust UI framework, [enzUI](https://github.com/enz1m/enzui), so the parts of the desktop know about each other: apps report what they're doing to the shell, share one on-device AI service, and follow the same permissions, theme and shortcuts.
 
 > [!NOTE]
-> enzimOS is in **alpha**. Back up your files before [installing](https://enzim.dev/docs/os/installing). Read the [current release notes and known issues](https://enzim.dev/download#release-notes).
+> enzimOS is in **beta**. Back up your files before [installing](https://enzim.dev/docs/os/installing). Read the [current release notes and known issues](https://enzim.dev/download#release-notes).
 
 ## Screenshots
 
@@ -71,7 +71,7 @@ More on [enzim.dev/desktop](https://enzim.dev/desktop) and [enzim.dev/apps](http
   </tr>
 </table>
 
-The [desktop ISO](https://enzim.dev/download) needs an x86-64 PC with UEFI and at least 4 GiB of RAM. Allow 40 GB of disk space. See the [installation guide](https://enzim.dev/docs/os/installing) for USB and Secure Boot instructions. The firewall is off on new installs starting with alpha-12. Updates preserve your existing setting.
+The [desktop ISO](https://enzim.dev/download) needs an x86-64 PC with UEFI and at least 4 GiB of RAM. Allow 40 GB of disk space. See the [installation guide](https://enzim.dev/docs/os/installing) for USB and Secure Boot instructions. The firewall is off by default; you can turn it on in Settings.
 
 Drivers your hardware needs, such as a fingerprint reader or Wi-Fi chip, are offered in Settings. You can also add the desktop to an existing Arch Linux install with [enzimos-arch](https://github.com/enz1m/enzimos-arch).
 
@@ -83,7 +83,7 @@ On another x86-64 Linux desktop with Flatpak, you can try the apps without insta
 
 ```sh
 flatpak remote-add --user --if-not-exists enzimos https://flatpak.enzim.dev/enzimos.flatpakrepo
-flatpak install --user enzimos io.github.enzui.Files
+flatpak install --user enzimos dev.enzim.Files
 ```
 
 See the [app list and launcher troubleshooting](https://enzim.dev/docs/apps#install-with-flatpak). Store ships as a native enzimOS package. Some features, including scanning, need enzimOS services.
@@ -121,14 +121,14 @@ Each part lives in its own repository. Open one to read more, build it or file a
 | Repository | What it is |
 |:---|:---|
 | [enzimos-shell](https://github.com/enz1m/enzimos-shell) | The Wayland desktop, Settings, lock screen and greeter. |
-| [installer](https://github.com/enz1m/installer) | Graphical installer: language, network, storage, encryption and account setup. |
+| [enzimos-installer-ui](https://github.com/enz1m/enzimos-installer-ui) | Graphical installer: language, network, storage, encryption and account setup. |
 | [enzimos-installer](https://github.com/enz1m/enzimos-installer) | Installer backend: prepares storage, installs packages and writes boot entries. |
-| [recovery](https://github.com/enz1m/recovery) | Recovery app: rescue files, review snapshots, read boot logs and restore backups. |
+| [enzimos-recovery](https://github.com/enz1m/enzimos-recovery) | Recovery app: rescue files, review snapshots, read boot logs and restore backups. |
 | [enzimos-recovery-tools](https://github.com/enz1m/enzimos-recovery-tools) | Native helpers behind Recovery: file rescue, snapshot and backup restore. |
 | [enzimos-packages](https://github.com/enz1m/enzimos-packages) | System packages and backend for updates, snapshots, backups, accounts and settings. |
 | [enzimos-mount](https://github.com/enz1m/enzimos-mount) | Drives, phones and network shares, replacing GVfs. |
 | [enzimos-phone-link](https://github.com/enz1m/enzimos-phone-link) | Pair an Android phone with the desktop for sharing and remote access. |
-| [enzimos-remote-android](https://github.com/enz1m/enzimos-remote-android) | The Android companion app for Phone Link. |
+| [enzimos-phone-link-android](https://github.com/enz1m/enzimos-phone-link-android) | The Android companion app for Phone Link. |
 | [enzimos-remote-access](https://github.com/enz1m/enzimos-remote-access) | Host SSH, SFTP and encrypted VNC desktop sharing. Off by default. |
 | [enzimos-app-permissions](https://github.com/enz1m/enzimos-app-permissions) | Inspects and changes Flatpak app permissions for Store and Settings. |
 | [enzimos-background-apps](https://github.com/enz1m/enzimos-background-apps) | Lists apps running in the background and how to stop them. |
@@ -183,7 +183,7 @@ Each part lives in its own repository. Open one to read more, build it or file a
 | [enzimos-manifests](https://github.com/enz1m/enzimos-manifests) | Distribution policy, app catalogue and release requirements. |
 | [enzimos-updates](https://github.com/enz1m/enzimos-updates) | Signed update publishing and delivery. |
 | [enzimos-arch](https://github.com/enz1m/enzimos-arch) | Adds the enzimOS desktop as an extra session on an existing Arch Linux install. |
-| [enzimos-app-submissions](https://github.com/enz1m/enzimos-app-submissions) | Submit apps to enzim Apps for review and publishing. |
+| [enzim-app-submissions](https://github.com/enz1m/enzim-app-submissions) | Submit apps to enzim Apps for review and publishing. |
 
 ### Websites
 
@@ -210,7 +210,7 @@ Each part lives in its own repository. Open one to read more, build it or file a
 
 ## Get involved
 
-- **Publish an app:** submit it to [enzim Apps](https://flatpak.enzim.dev/developers) through [enzimos-app-submissions](https://github.com/enz1m/enzimos-app-submissions).
+- **Publish an app:** submit it to [enzim Apps](https://flatpak.enzim.dev/developers) through [enzim-app-submissions](https://github.com/enz1m/enzim-app-submissions).
 - **Report a bug:** open an issue in the repository for that part (see [Apps](#apps) and [Parts](#parts)).
 - **Build from source:** [build the ISO or install on Arch](https://enzim.dev/docs/os/building), or [write your first enzUI app](https://enzim.dev/docs/enzui/first-app).
 
