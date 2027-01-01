@@ -15,7 +15,7 @@
   <a href="https://enzim.dev"><img alt="Website" src="https://img.shields.io/badge/website-enzim.dev-1f2328?style=flat-square"></a>
   <a href="https://enzim.dev/download"><img alt="Download" src="https://img.shields.io/badge/download-ISO-2563eb?style=flat-square"></a>
   <a href="https://enzim.dev/docs"><img alt="Docs" src="https://img.shields.io/badge/docs-enzim.dev%2Fdocs-1f2328?style=flat-square"></a>
-  <a href="https://discord.gg/FFy59TFRz"><img alt="Discord" src="https://img.shields.io/badge/chat-Discord-5865f2?style=flat-square&logo=discord&logoColor=white"></a>
+  <a href="https://forum.enzim.dev"><img alt="Forum" src="https://img.shields.io/badge/community-Forum-22639c?style=flat-square&logo=discourse&logoColor=white"></a>
   <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-d97706?style=flat-square">
 </p>
 
@@ -217,7 +217,7 @@ Each part lives in its own repository. Open one to read more, build it or file a
 
 ## Contact
 
-Questions and chat: [Discord](https://discord.gg/FFy59TFRz). Email: [hello@enzim.dev](mailto:hello@enzim.dev)
+Questions and chat: [forum.enzim.dev](https://forum.enzim.dev). Email: [hello@enzim.dev](mailto:hello@enzim.dev)
 
 ## License
 
